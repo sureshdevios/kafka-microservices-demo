@@ -31,3 +31,21 @@ build/
 
 ### VS Code ###
 .vscode/
+# Maven
+target/
+*.log
+*.class
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+*.jar
+*.war
+
